@@ -1,3 +1,14 @@
+> [!WARNING]
+> **Retired on 2026-12-02. This plugin is no longer maintained — please do not install it.**
+>
+> - **npm**: `@58catmiao/dsh-sciwork` is deprecated; it stays published only so existing installs do not break.
+> - **Market**: removed from the discovery surface (`dsh-plugin*` topics dropped, the bundled `market/plugins.json` index emptied, repository archived read-only).
+> - **GitHub**: archived, kept for reference; issues and PRs are closed.
+> - **Already installed?** `pnpm remove @58catmiao/dsh-sciwork`. Your research library is plain JSON and files — uninstalling does not touch it.
+> - **What survives**: `skills/origin-plot` (measured parameter table for the 74 Origin MCP tools + journal layout data) now lives as a standalone skill with no dependency on this plugin.
+>
+> Why it stopped: the positioning was wrong. Only the plotting recipes and journal specs were worth anything; everything else turned a one-sentence task into a seven-stage state machine, 49 tools, a two-step confirm dance and a read-only panel. More machinery, longer path to the actual work.
+
 # dsh-sciwork
 
 > Research mode for DSH (DeepSeek Harness): an agent preset, a research library that lives on your disk, a panel, and a handful of skills.
